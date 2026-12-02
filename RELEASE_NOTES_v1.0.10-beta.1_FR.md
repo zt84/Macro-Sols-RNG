@@ -1,20 +1,14 @@
-# Sol's RNG Control Center — BÊTA 1.0.10
+# Sol's RNG Control Center — BÊTA 1.0.11
 
-## Correctif du délai de détection des marchands
+## Page Patch et vérification des mises à jour GitHub
 
-- La lecture OCR des marchands utilise maintenant son propre intervalle cible fixe de 1,0 seconde ; elle ne dépend plus du paramètre général `PollSeconds` des réglages d'écran/journaux. Un intervalle d'écran de 30 ou 60 secondes ne peut donc plus ralentir le scan Merchant. Une seconde est une cadence cible entre les débuts de cycles : une capture ou une OCR lente peut prendre plus longtemps, et les cycles dépassant 2,5 secondes sont signalés dans le journal.
-- Les notifications Discord des marchands sont envoyées hors du thread de capture/OCR. Jusqu'à huit destinations webhook sont traitées en parallèle ; un webhook lent ou inaccessible ne bloque donc plus la surveillance des marchands.
-- Le journal indique la cadence cible et signale les cycles OCR qui dépassent 2,5 secondes, pour faciliter le diagnostic d'un ralentissement de la capture Windows ou de la reconnaissance OCR.
+- La page Patch consulte les Releases publiques de `zt84/Macro-Sols-RNG` au démarrage de l'application.
+- Une action **Rechercher les mises à jour** est disponible directement dans la page Patch.
+- Un badge rouge `!` apparaît uniquement lorsqu'une Release plus récente que la version installée est trouvée et n'a pas encore été consultée. Le tag déjà vu est mémorisé localement.
+- La page Patch affiche le nom, le tag, la date de publication et les notes de version de la Release.
+- Le bouton GitHub ouvre la page officielle de la Release. Le téléchargement et l'installation restent manuels : l'application ne télécharge et n'exécute jamais une mise à jour automatiquement.
+- Le contrôle lit uniquement les métadonnées publiques des Releases. Il n'envoie aucune configuration, URL de webhook, lien Roblox, identifiant de rôle ou journal personnel.
 
-## Fonctionnalités incluses
+## Important
 
-- Annonces Mari, Jester et Rin avec référence au démarrage et protection anti-doublon.
-- Plusieurs destinations webhook Discord par catégorie.
-- Notifications de biomes et d'auras, avec filtre de rareté des auras.
-- Interface française et anglaise, Accueil guidé, FAQ, diagnostics et tests.
-
-## Limites de la BÊTA
-
-- Cette version doit encore être testée sur de vrais PC Windows 10/11 64 bits.
-- La détection dépend de la zone de chat Roblox visible, de la qualité OCR et de la capture Windows.
-- L'exécutable n'est pas signé ; télécharge-le uniquement depuis la page Releases de ce dépôt. Ne désactive pas les protections Windows pour le lancer.
+Le logiciel reste en bêta. Une connexion Internet est nécessaire pour vérifier les Releases. Si GitHub est indisponible ou limite temporairement les requêtes, l'application continue de fonctionner et la page Releases peut être ouverte manuellement.
