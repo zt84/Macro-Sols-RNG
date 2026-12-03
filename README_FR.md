@@ -1,26 +1,22 @@
-# Sol's RNG Control Center — BÊTA 1.0.11
+# Sol's RNG Control Center — Téléchargements officiels
 
-Application compagnon Windows pour Sol's RNG. Elle regroupe les notifications Discord, la détection des annonces de marchands dans le chat, la surveillance BloxstrapRPC, les alertes de biomes et d'auras, les réglages de zone d'écran, les diagnostics et une FAQ intégrée. Les réglages de biomes incluent des sélecteurs groupés indépendants pour les biomes rares et naturels.
+**Version préparée : BÊTA 1.0.12**
 
-## Dossiers du projet
+Compagnon Windows pour Sol's RNG : détection des marchands, suivi BloxstrapRPC, notifications Discord, alertes de biomes et d'auras, diagnostics, FAQ et vérification des Releases GitHub dans Patch.
 
-- `00_Installateur/` — Scripts Windows de lancement, de tests et de création des publications. Réservé au responsable du projet.
-- `01_Documentation/` — Guides français, notes de version, structure du projet et rapports de tests.
-- `Core/` — Application et modules de fonctionnement.
-- `Tests/` — Tests automatisés de régression et fichiers de test.
-- `Assets/` — Icônes, logos, avatar des crédits, modèles OCR et exemples de profils.
-- `99_Publication/` — Dossier généré après une compilation Windows réussie ; il contient les livrables EXE et ZIP.
+> **BÊTA :** des comportements inattendus, détections manquées ou problèmes de compatibilité restent possibles.
 
-## Construire l'EXE sur Windows
+## Téléchargement
 
-La publication doit être construite sur Windows avec Python stable 64 bits de la branche 3.13 (Python 3.13.17 ou version stable ultérieure de cette branche) et Tcl/Tk activé. Ouvre `00_Installateur/` puis lance `00_CREER_EXE_ET_ZIP_BETA.bat`. Le script exécute les tests, vérifie le paquet Tkinter/Tcl/Tk, construit le dossier de contrôle et l'EXE autonome, puis prépare les deux livrables dans `99_Publication/`.
+Télécharge l'EXE ou le ZIP depuis la [page GitHub Releases](../../releases). Le ZIP est conseillé pour les nouveaux utilisateurs. Python n'est pas nécessaire pour les testeurs.
 
-Les utilisateurs finaux n'ont besoin que de l'EXE publié ou du ZIP de distribution ; ils n'ont pas besoin d'installer Python. Ne publie jamais de configuration contenant des webhooks privés, des identifiants de rôles Discord ou des liens personnels de serveur privé.
+## Mises à jour
 
-## Distribution officielle sur GitHub
+Patch vérifie les métadonnées publiques des Releases au démarrage et sur demande. Il affiche les nouvelles versions et ouvre leur page GitHub officielle. Il ne télécharge et n'exécute jamais les mises à jour automatiquement.
 
-Le dépôt public de distribution doit contenir uniquement le README de téléchargement, les consignes de sécurité et les fichiers joints aux Releases. Garde le ZIP source de développement, `.build_cache`, les configurations personnelles et l'environnement de tests hors du dépôt public de téléchargements, sauf si tu décides volontairement de publier et de choisir une licence pour le code source.
+## Aide
 
-## Vérification des mises à jour
+Pour obtenir de l'aide, rejoins le [Discord du projet](https://discord.gg/Bke2Dm3NCu). Ne partage jamais publiquement les URL de webhook, fichiers de configuration, liens de serveur privé, Role IDs ou journaux non expurgés.
 
-La page Patch consulte les métadonnées publiques des Releases GitHub au démarrage et permet une vérification manuelle. Aucune configuration Discord, URL webhook, donnée Roblox ou journal personnel n’est envoyé. Le téléchargement et l’installation restent manuels.
+Projet communautaire non officiel, sans affiliation avec Roblox Corporation ni les développeurs de Sol's RNG.
+
